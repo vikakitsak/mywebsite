@@ -26,3 +26,6 @@ Settings → Pages → Build and deployment → Source: *Deploy from a branch* �
 
 ## Технології
 Чисті HTML/CSS/JS без збірки. 3D — [three.js](https://threejs.org) (лежить у `js/vendor`).
+
+## Польська за 30 днів
+Папка `polski/` — окремий курс розмовної польської: `data.js` (уроки й тексти), `app.js` (логіка), `style.css`. Прогрес зберігається в браузері. Розмова з Claude працює лише у версії на claude.ai.
